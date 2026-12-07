@@ -1,0 +1,7 @@
+<?php
+// Gabungkan dengan routes/web.php Modul 10; pertahankan route home dan profile.
+use App\Http\Controllers\EmployeeController;
+use Illuminate\Support\Facades\Route;
+
+Route::redirect('/', '/employees');
+Route::resource('employees', EmployeeController::class);
